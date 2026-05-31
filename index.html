@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petal Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fredoka+One&family=Jersey+25&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- FLOATING PETALS -->
+  <div class="petalas-container">
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+    <div class="petala"></div><div class="petala"></div><div class="petala"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="./lotusPng.png" alt="Petal Play">
+      <h1>Petal <span>Play</span></h1>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="main-nav">
+      <a class="active" href="#inicio" onclick="closeMenu()">Início</a>
+      <a href="#sobre" onclick="closeMenu()">Sobre</a>
+      <a href="#mvv" onclick="closeMenu()">MVV</a>
+      <a href="#equipe" onclick="closeMenu()">Equipe</a>
+      <a href="#contato" onclick="closeMenu()">Contato</a>
+    </nav>
+
+    <div class="header-right">
+      
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Alternar tema">
+        <!-- Sun icon -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/>
+          <line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/>
+          <line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <!-- Moon icon -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+        </svg>
+        <span id="theme-label">Modo Claro</span>
+      </button>
+      <a href="#contato" class="contact-btn">Fale Conosco</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+
+        
+
+        <h2>Petal <span>Play</span></h2>
+
+        <h3>Tecnologia que transforma ideias em <span>impacto.</span></h3>
+
+        <p>Somos uma empresa de tecnologia que desenvolve soluções inovadoras através da gamificação, unindo criatividade, propósito e tecnologia para transformar experiências e melhorar vidas.</p>
+
+        <div class="hero-buttons">
+          <a href="#sobre" class="pink-btn">Conheça a Empresa</a>
+          <a href="#mvv" class="outline-btn">Nossos Valores</a>
+        </div>
+
+        <div class="hero-cards">
+
+          <div class="mini-card">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ff2d87" stroke-width="2">
+                <rect x="2" y="6" width="20" height="14" rx="2"/>
+                <path d="M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+                <circle cx="12" cy="13" r="2"/>
+                <path d="M16 13h2M6 13h2"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Gamificação</h4>
+              <p>Experiências engajadoras</p>
+            </div>
+          </div>
+
+          <div class="mini-card">
+            <div class="icon green-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#7BAF2F" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Tecnologia</h4>
+              <p>Soluções modernas e acessíveis</p>
+            </div>
+          </div>
+
+          <div class="mini-card">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ff2d87" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Impacto Social</h4>
+              <p>Projetos que geram valor real</p>
+            </div>
+          </div>
+
+          <div class="mini-card">
+            <div class="icon blue-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#5b8af0" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Acessibilidade</h4>
+              <p>Inclusão para todos os usuários</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- FLOWER -->
+      <div class="hero-image">
+        <div class="flowers">
+          <div class="flower flower--1">
+            <div class="flower__leafs flower__leafs--1">
+              <div class="flower__leaf flower__leaf--1"></div>
+              <div class="flower__leaf flower__leaf--2"></div>
+              <div class="flower__leaf flower__leaf--3"></div>
+              <div class="flower__leaf flower__leaf--4"></div>
+              <div class="flower__white-circle"></div>
+              <div class="flower__light flower__light--1"></div>
+              <div class="flower__light flower__light--2"></div>
+              <div class="flower__light flower__light--3"></div>
+              <div class="flower__light flower__light--4"></div>
+              <div class="flower__light flower__light--5"></div>
+              <div class="flower__light flower__light--6"></div>
+              <div class="flower__light flower__light--7"></div>
+              <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+              <div class="flower__line__leaf flower__line__leaf--1"></div>
+              <div class="flower__line__leaf flower__line__leaf--2"></div>
+              <div class="flower__line__leaf flower__line__leaf--3"></div>
+              <div class="flower__line__leaf flower__line__leaf--4"></div>
+              <div class="flower__line__leaf flower__line__leaf--5"></div>
+              <div class="flower__line__leaf flower__line__leaf--6"></div>
+            </div>
+          </div>
+
+          <div class="flower flower--2">
+            <div class="flower__leafs flower__leafs--2">
+              <div class="flower__leaf flower__leaf--1"></div>
+              <div class="flower__leaf flower__leaf--2"></div>
+              <div class="flower__leaf flower__leaf--3"></div>
+              <div class="flower__leaf flower__leaf--4"></div>
+              <div class="flower__white-circle"></div>
+              <div class="flower__light flower__light--1"></div>
+              <div class="flower__light flower__light--2"></div>
+              <div class="flower__light flower__light--3"></div>
+              <div class="flower__light flower__light--4"></div>
+              <div class="flower__light flower__light--5"></div>
+              <div class="flower__light flower__light--6"></div>
+              <div class="flower__light flower__light--7"></div>
+              <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+              <div class="flower__line__leaf flower__line__leaf--1"></div>
+              <div class="flower__line__leaf flower__line__leaf--2"></div>
+              <div class="flower__line__leaf flower__line__leaf--3"></div>
+              <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+          </div>
+
+          <div class="flower flower--3">
+            <div class="flower__leafs flower__leafs--3">
+              <div class="flower__leaf flower__leaf--1"></div>
+              <div class="flower__leaf flower__leaf--2"></div>
+              <div class="flower__leaf flower__leaf--3"></div>
+              <div class="flower__leaf flower__leaf--4"></div>
+              <div class="flower__white-circle"></div>
+              <div class="flower__light flower__light--1"></div>
+              <div class="flower__light flower__light--2"></div>
+              <div class="flower__light flower__light--3"></div>
+              <div class="flower__light flower__light--4"></div>
+              <div class="flower__light flower__light--5"></div>
+              <div class="flower__light flower__light--6"></div>
+              <div class="flower__light flower__light--7"></div>
+              <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+              <div class="flower__line__leaf flower__line__leaf--1"></div>
+              <div class="flower__line__leaf flower__line__leaf--2"></div>
+              <div class="flower__line__leaf flower__line__leaf--3"></div>
+              <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+          </div>
+
+          <div class="long-g long-g--2">
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:4.4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:4.6s"><div class="leaf leaf--3"></div></div>
+          </div>
+
+          <div class="long-g long-g--4">
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--3"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="about-section">
+    <div class="about-content">
+      <div class="about-text">
+        <h2>Sobre a <span>Petal</span> <strong>Play</strong></h2>
+        <p>Inspirada na flor de lótus, símbolo de crescimento, harmonia e renovação, a Petal Play nasceu com o propósito de transformar desafios em oportunidades através da tecnologia e da gamificação.</p>
+        <p>Desenvolvemos soluções que simplificam o cotidiano, promovem aprendizado, bem-estar e criam experiências mais intuitivas, inclusivas e significativas.</p>
+        <div class="quote-box">
+          <div class="quote-icon">✿</div>
+          <p>Assim como a flor de lótus floresce mesmo em águas turvas, acreditamos que a tecnologia pode florescer em qualquer ambiente e gerar mudança.</p>
+        </div>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" alt="Equipe Petal Play">
+      </div>
+    </div>
+  </section>
+
+  <!-- MVV -->
+  <section id="mvv" class="mvv-section">
+    <div class="mvv-header">
+      <h2>Missão, Visão e Valores</h2>
+      <p>Os pilares que guiam cada decisão e cada linha de código que escrevemos.</p>
+    </div>
+    <div class="mvv-container">
+      <div class="mvv-card">
+        <div class="mvv-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <circle cx="12" cy="12" r="4"/>
+            <line x1="12" y1="2" x2="12" y2="4"/>
+            <line x1="12" y1="20" x2="12" y2="22"/>
+            <line x1="2" y1="12" x2="4" y2="12"/>
+            <line x1="20" y1="12" x2="22" y2="12"/>
+          </svg>
+        </div>
+        <div>
+          <h3>Missão</h3>
+          <p>Desenvolver soluções tecnológicas inovadoras que simplifiquem o cotidiano e promovam experiências acessíveis, criativas e impactantes.</p>
+        </div>
+      </div>
+
+      <div class="mvv-card">
+        <div class="mvv-icon green">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="green-title">Visão</h3>
+          <p>Ser reconhecida como uma empresa referência em inovação, tecnologia e gamificação.</p>
+        </div>
+      </div>
+
+      <div class="mvv-card">
+        <div class="mvv-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+        <div>
+          <h3>Valores</h3>
+          <ul>
+            <li>Inovação</li>
+            <li>Criatividade</li>
+            <li>Ética</li>
+            <li>Responsabilidade</li>
+            <li>Foco no usuário</li>
+            <li>Compromisso social</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRESSO / GAMIFICAÇÃO -->
+  <section id="progresso" class="progress-section">
+    <div class="progress-header">
+      <h2>Nosso Progresso</h2>
+      <p>Cada projeto concluído é um nível conquistado. Veja nossa evolução em tempo real.</p>
+    </div>
+    <div class="progress-grid">
+      <div class="progress-card">
+        <div class="progress-icon picon-pink">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ff2d87" stroke-width="2">
+            <rect x="2" y="6" width="20" height="14" rx="2"/>
+            <path d="M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+            <circle cx="12" cy="13" r="2"/>
+          </svg>
+        </div>
+        <h4>Projetos Gamificados</h4>
+        <div class="prog-bar"><div class="prog-fill prog-fill-pink" style="width:85%"></div></div>
+        <div class="prog-label"><span>Nível 8</span><span>85%</span></div>
+      </div>
+      <div class="progress-card">
+        <div class="progress-icon picon-green">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#7BAF2F" stroke-width="2">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h4>Impacto Social</h4>
+        <div class="prog-bar"><div class="prog-fill prog-fill-green" style="width:70%"></div></div>
+        <div class="prog-label"><span>Nível 7</span><span>70%</span></div>
+      </div>
+      <div class="progress-card">
+        <div class="progress-icon picon-blue">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#5b8af0" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+        </div>
+        <h4>Inovação Tecnológica</h4>
+        <div class="prog-bar"><div class="prog-fill prog-fill-blue" style="width:92%"></div></div>
+        <div class="prog-label"><span>Nível 9</span><span>92%</span></div>
+      </div>
+      <div class="progress-card">
+        <div class="progress-icon picon-orange">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ff9800" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+            <path d="M16 3.13a4 4 0 010 7.75"/>
+          </svg>
+        </div>
+        <h4>Engajamento de Usuários</h4>
+        <div class="prog-bar"><div class="prog-fill prog-fill-orange" style="width:78%"></div></div>
+        <div class="prog-label"><span>Nível 8</span><span>78%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section id="equipe" class="team-section">
+    <div class="team-header">
+      <h2>Quem faz acontecer</h2>
+      <p>Quatro criadores apaixonados por tecnologia, criatividade e inovação, unidos para transformar ideias em soluções que fazem a diferença.</p>
+    </div>
+
+    <div class="team-grid">
+      <!-- Letícia -->
+      <div class="member">
+        <div class="member-level">Lv. 10</div>
+        <div class="member-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <h3>Letícia</h3>
+        <p>Desenvolvimento, estruturação e idealização do projeto.</p>
+        <div class="line"></div>
+      </div>
+
+      <!-- Maria Fernanda -->
+      <div class="member">
+        <div class="member-level"></div>
+        <div class="member-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <h3>Maria Fernanda</h3>
+        <p>Desenvolvimento e organização da proposta tecnológica.</p>
+        <div class="line"></div>
+      </div>
+
+      <!-- Pietra -->
+      <div class="member">
+        <div class="member-level"></div>
+        <div class="member-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <h3>Pietra</h3>
+        <p>Desenvolvimento e criação da identidade visual da empresa.</p>
+        <div class="line"></div>
+      </div>
+
+      <!-- Felipe -->
+      <div class="member">
+        <div class="member-level"></div>
+        <div class="member-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <h3>Felipe</h3>
+        <p>Desenvolvimento e suporte técnico das soluções digitais.</p>
+        <div class="line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="contact-section">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h2>Entre em <span>Contato</span></h2>
+        <p>Tem um projeto em mente? Quer saber mais sobre nossas soluções? Mande uma mensagem — adoramos novas ideias e parcerias.</p>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <span>contato@petalplay.com</span>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </div>
+            <span>@petalplay.oficial</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <div class="contact-form-card">
+          <div class="form-group">
+            <label>Seu Nome</label>
+            <input type="text" placeholder="Como podemos te chamar?">
+          </div>
+          <div class="form-group">
+            <label>Seu Email</label>
+            <input type="email" placeholder="seuemail@exemplo.com">
+          </div>
+          <div class="form-group">
+            <label>Assunto</label>
+            <input type="text" placeholder="Sobre o que você quer falar?">
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea rows="4" placeholder="Conte-nos mais sobre seu projeto ou dúvida..."></textarea>
+          </div>
+          <button class="contact-submit">
+            <span>Enviar Mensagem</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-wave"></div>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="PetalPlay.jpg" alt="Petal Play">
+        <h2>Petal <span>Play</span></h2>
+      </div>
+      <div class="footer-column">
+        <h4>Petal Play LTDA.</h4>
+        <p>Empresa de tecnologia voltada ao desenvolvimento de soluções gamificadas.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Links</h4>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#mvv">MVV</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-column">
+        <h4>Contato</h4>
+        <p>contato@petalplay.com</p>
+        <p>@petalplay.oficial</p>
+      </div>
+    </div>
+    <div class="copyright">© 2025 Petal Play. Todos os direitos reservados.</div>
+  </footer>
+
+  <!-- EASTER EGG OVERLAY -->
+  <div id="easter-egg-overlay" style="
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:99999;
+    background:#000;
+    cursor:pointer;
+  " onclick="closeEasterEgg()">
+    <img src="./Captura de tela 2026-05-29 181714.png" alt="" style= "height: 800px;">
+    <audio id="easter-audio" src="./Man Screaming - CEEDAY Sound Effect (HD) - Gaming Sound FX (youtube).mp3" autoplay loop></audio>
+    <div style="
+      position:absolute;
+      bottom:24px;
+      width:100%;
+      text-align:center;
+      color:rgba(255,255,255,0.4);
+      font-family:'Poppins',sans-serif;
+      font-size:13px;
+      letter-spacing:1px;
+    ">clique para fechar</div>
+  </div>
+
+  <script>
+    function closeEasterEgg() {
+      const overlay = document.getElementById('easter-egg-overlay');
+      const audio = document.getElementById('easter-audio');
+      audio.pause();
+      audio.currentTime = 0;
+      overlay.style.display = 'none';
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const btn = document.querySelector('.contact-submit');
+      if (btn) {
+        btn.addEventListener('click', function () {
+          const overlay = document.getElementById('easter-egg-overlay');
+          const audio = document.getElementById('easter-audio');
+          overlay.style.display = 'block';
+          audio.play().catch(() => {});
+        });
+      }
+    });
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.getAttribute('data-theme') === 'dark';
+      html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      document.getElementById('theme-label').textContent = isDark ? 'Modo Escuro' : 'Modo Claro';
+    }
+    function toggleMenu() {
+      const nav = document.getElementById('main-nav');
+      const btn = document.querySelector('.menu-toggle');
+      nav.classList.toggle('open');
+      btn.classList.toggle('active');
+    }
+    function closeMenu() {
+      document.getElementById('main-nav').classList.remove('open');
+      document.querySelector('.menu-toggle').classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>
